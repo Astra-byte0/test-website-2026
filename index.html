@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Web Template</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Glassmorphism Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">NEXUS<span>.</span></a>
+      
+      <nav class="nav-links" id="nav-links">
+        <!-- The sliding magnetic pill indicator -->
+        <div class="nav-indicator" id="nav-indicator"></div>
+        
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#showcase" class="nav-link">Showcase</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-primary">Get Started</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Sections -->
+  <main>
+    <section id="home" class="hero">
+      <div class="glow-orb"></div>
+      <div class="container">
+        <span class="badge">Deployed on Cloudflare Pages</span>
+        <h1>Build faster with a <span class="gradient-text">sleek modern</span> foundation.</h1>
+        <p>A lightweight, zero-dependency starter template featuring glassmorphism, smooth scroll-spy navigation, and a dynamic sliding indicator.</p>
+        <div class="hero-buttons">
+          <a href="#features" class="btn-primary">Explore Features</a>
+          <a href="#showcase" class="btn-secondary">View Demo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Core Architecture</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Edge Ready</h3>
+            <p>Pure HTML, CSS, and vanilla JS means zero build times and instant global caching on Cloudflare's edge network.</p>
+          </div>
+          <div class="card">
+            <h3>Dynamic Navbar</h3>
+            <p>Hover over the nav links or scroll down the page to watch the magnetic pill track your position smoothly.</p>
+          </div>
+          <div class="card">
+            <h3>Dark Mode Native</h3>
+            <p>Crafted with deep slate backgrounds, subtle borders, and vibrant accent gradients easy on the eyes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="showcase" class="section">
+      <div class="container">
+        <h2>Interactive Showcase</h2>
+        <div class="showcase-box">
+          <p>Scroll past this section to see the navigation bar automatically shrink, blur, and hide when scrolling down—then reappear the instant you scroll up.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Ready for GitHub</h2>
+        <p class="subtitle">Push these three files to your repository, connect it to Cloudflare Pages, and your site is live in seconds.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
